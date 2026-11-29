@@ -1,0 +1,11 @@
+*.log
+*.b64
+*.mp4
+*.png
+.DS_Store
+demo_frames/
+scripts/fund_keys.py
+scripts/capture_shots.py
+build_clearring_demo.py
+dora_description.md
+clearring_aside_task.txt
