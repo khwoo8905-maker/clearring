@@ -140,6 +140,8 @@ All four packages are deployed, verified `"status": "live"` on **`onyx-1`**, and
 - **Ring #2 — Cross-Realm Coop 3-Node Triangle (`3.00 GNOT` = `100%` 0-cash cleared)**: https://onyx.testnets.gno.land/r/g16wh83std72ctxjw5srhkl5dvzle9hvn73v5tar/clearring:ring/2
 - **Obligation #1 Forensic Receipt (`:obligation/1`)**: https://onyx.testnets.gno.land/r/g16wh83std72ctxjw5srhkl5dvzle9hvn73v5tar/clearring:obligation/1
 - **Composable Guild Coop Realm (`r/clearring_coop`)**: https://onyx.testnets.gno.land/r/g16wh83std72ctxjw5srhkl5dvzle9hvn73v5tar/clearring_coop
+- **Demo Video (1080p HD, 2:58)**: https://youtu.be/Yp4-hrtdzIQ
+- **DoraHacks Gnome Tavern BUIDL**: https://dorahacks.io/build/52500
 
 | Package / Live On-Chain Proof | Block | Status | TX Hash |
 | --- | ---: | --- | --- |
